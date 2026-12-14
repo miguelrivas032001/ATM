@@ -1,7 +1,7 @@
 // Base de datos de usuarios y contraseñas
 var usuarios = [
     { usuario: 'miguel', contraseña: '123456' },
-    { usuario: 'samuel', contraseña: 'gei' },
+    { usuario: 'samuel', contraseña: '654321' },
   ];
   
   // Función para verificar las credenciales del usuario

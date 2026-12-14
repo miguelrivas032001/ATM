@@ -17,7 +17,7 @@ function depositarAhorro() {
     depositoInput.value = "";
     
     setTimeout(function(){
-        window.location.href = "transaccionExitosa.html";
+        window.location.href = "TransaccionExitosa.html";
     }, 1500);
 }
 

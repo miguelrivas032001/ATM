@@ -58,6 +58,7 @@ Haz doble clic en **`HTML/Login.html`**.
 | Usuario | Contraseña |
 |---|---|
 | `miguel` | `123456` |
+| `samuel` | `654321` |
 
 > [!TIP]
 > El saldo empieza en **$0**. Primero entra a **Depositar fondos** y después prueba **Retirar efectivo**.
@@ -102,7 +103,7 @@ flowchart TD
 > Es un proyecto **educativo**. El login se valida en el navegador y no protege nada: no lo uses con contraseñas ni datos reales.
 
 <details>
-<summary>🩺 <b>Después de depositar sale "archivo no encontrado" (Linux / macOS / GitHub Pages)</b></summary>
+
 
 `js/depositos.js` redirige a `transaccionExitosa.html`, pero el archivo se llama `TransaccionExitosa.html`. En Windows funciona; en sistemas que distinguen mayúsculas, cambia la `t` por `T` en ese archivo.
 
